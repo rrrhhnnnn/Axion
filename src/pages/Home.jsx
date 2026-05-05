@@ -4,7 +4,6 @@ import { ArrowUpRight, Brain, Network, Cpu, Infinity as InfinityIcon } from "luc
 import GridBackground from "../components/GridBackground";
 import SystemTelemetry from "../components/SystemTelemetry";
 import Marquee from "../components/Marquee";
-// import ViewSource from "../components/ViewSource";
 
 const capabilities = [
   { n: "01", icon: Brain, title: "Autonomous Reasoning", desc: "Agents that plan, reflect, and self-correct across unbounded time horizons." },
@@ -23,7 +22,6 @@ const stats = [
 export default function Home() {
   return (
     <main className="pt-28">
-      {/* //<ViewSource pageKey="home" /> */}
       {/* HERO */}
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">
         <GridBackground />
